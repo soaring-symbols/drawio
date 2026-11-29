@@ -11,7 +11,7 @@
         "globals": "^17.14.0",
         "jsdom": "^31.0.1",
         "prettier": "^3.9.10",
-        "soaring-symbols": "0.6.1",
+        "soaring-symbols": "0.6.2",
       },
     },
   },
@@ -198,7 +198,7 @@
 
     "shebang-regex": ["shebang-regex@3.0.0", "", {}, "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A=="],
 
-    "soaring-symbols": ["soaring-symbols@0.6.1", "", { "peerDependencies": { "@resvg/resvg-wasm": "2.6.2" }, "optionalPeers": ["@resvg/resvg-wasm"] }, "sha512-WI0tO9Y97rJn+9ZsN2jDvyATX0ojCdvJ2VYFHLRkiKCKGgZnQ4jSoHVZdA9AZC1u7RYwpPp9JlxBR5i80Oyk6A=="],
+    "soaring-symbols": ["soaring-symbols@0.6.2", "", { "peerDependencies": { "@resvg/resvg-wasm": "2.6.2" }, "optionalPeers": ["@resvg/resvg-wasm"] }, "sha512-L6Up4s36zaSfe1tUBMjsrtOFKXbCeR7ZROYDfD4PjkEu4ofxNEoWEYEGbj8UTznLJ6ytTk93i0BfZCvefJya1A=="],
 
     "tldts": ["tldts@7.5.5", "", { "dependencies": { "tldts-core": "^7.5.5" }, "bin": "bin/cli.js" }, "sha512-Hy6IImaWALzJOgCIss4gIFi4G0M9lqk95pFKCUVxQPZw+biZ1Pv6f28JpYgahpJB+BufA0HYsIU/aP/WIx3KRg=="],
 
